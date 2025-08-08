@@ -1,0 +1,68 @@
+
+
+// Variable declarations
+var x: integer;
+var y: integer;
+var z: boolean;
+var message: string;
+
+// Constant declaration
+constant MAX: 100;
+
+// Function declaration
+function add(a: integer, b: integer): integer
+begin
+    var result: integer;
+    result := a + b;
+    return(result);
+end;
+
+// Procedure declaration
+procedure printMax()
+begin
+    write(MAX);
+end;
+
+// Main program with various statements
+procedure main()
+begin
+    // Assignment
+    x := 10;
+    y := 20;
+    
+    // If statement
+    if x < y then
+        z := true;
+    fi;
+    
+    // If-else statement
+    if x > y then
+        message := "x is greater";
+    else
+        message := "y is greater or equal";
+    fi;
+    
+    // While loop
+    while x < 15 do
+        x := x + 1;
+    od;
+    
+    // For loop
+    for y := 1 to 5 do
+        x := x + y;
+    od;
+    
+    // Function call
+    x := add(x, y);
+    
+    // Procedure call
+    printMax();
+    
+    // Read and write
+    read(y);
+    write(x);
+    
+    // Complex expressions
+    z := (x > y) and (y < MAX) or not (x = 0);
+    x := (x + y) * 2 / (1 + 1);
+end;

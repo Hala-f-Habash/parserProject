@@ -1,0 +1,75 @@
+##Sample N23 program for testing the parser
+
+## Constant declaration
+constant MAX_SIZE = 100;
+
+## Variable declarations
+var x: integer;
+var y: integer;
+var c: integer;
+##var c: integer;
+
+var flag: boolean;
+var message: string;
+var pi: float;
+
+## Simple assignment statements
+x := 10;
+y := x + 5;
+flag := true;
+message := "Hello, world!";
+pi := 3.14159;
+
+## If statement
+if x > y then
+  flag := false;
+else
+  flag := true;
+fi;
+
+## While loop
+while x > 0 do
+  x := x - 1;
+od;
+
+## While loop
+while x > 0 do
+
+  x := x - 1;
+
+od;
+
+## For loop
+for y := 1 to 10 do
+  x := x + y;
+od;`
+
+## Read and write statements
+read(x);
+write(y);
+
+## Function declaration
+function add(a: integer, b: integer): integer
+  begin
+
+    return(a + b);
+  end;
+
+## Procedure declaration
+procedure print_message(msg: string)
+  begin
+    write(msg);
+  end;
+
+## Block with local variables
+begin
+  var temp: integer;
+  temp := x + y;
+  x := temp * 2;
+end;
+
+## Complex expressions
+x := (5 + 3) * 2 - 4 / 2;
+flag := (x > 10) and (y < 20) or not flag;
+pi :=x + y and c;
+
